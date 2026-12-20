@@ -1,0 +1,12 @@
+{
+  "deckId": "换成 import_article 返回的 deckId",
+  "patches": [
+    {
+      "op": "replace",
+      "blockId": "b4",
+      "block": {
+        "kind": "p"
+      }
+    }
+  ]
+}
